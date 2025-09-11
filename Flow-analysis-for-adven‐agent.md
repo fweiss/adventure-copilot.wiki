@@ -17,3 +17,19 @@ Simply creates an ``Agent`` object with:
 - instructions
 - tools
 > There are only two tools: ``game_eval``, ``game_reset``
+
+## class ``AdventSession``
+Provides an interface to the REPL via ``expect``. It has four methods:
+- start
+- stop
+- ensure_running
+- eval
+It also declares the following with typing.Optional for type coherence:
+- repl: used to send a command the the game
+- proc: used to access the game subprocess
+
+### method ``start``
+- initializes proc with a ``pexpect.spawn`` of the adventure executable
+- initializes repl wrapper to sent/receive data to the game
+
+
