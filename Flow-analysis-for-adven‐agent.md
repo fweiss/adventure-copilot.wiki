@@ -32,12 +32,15 @@ It also declares the following with typing.Optional for type coherence:
 - initializes proc with a ``pexpect.spawn`` of the adventure executable
 - initializes repl wrapper to sent/receive data to the game
 
-## startdemo loop
+## ``run_demoloop``
 - parameter is agent
 - which exposes methods in AgentSession
 - uses``input_items: list[TResponseInputItem] = []``
+- gets user input with hard-wired ``input("<prompt>")``
 - sends result to ``Runner.run_streamed``
 - result events are only printed
+
+> Need to change input prompt in ``agents/repl.py``
 
 
 
