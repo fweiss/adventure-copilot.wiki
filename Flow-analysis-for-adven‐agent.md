@@ -32,4 +32,13 @@ It also declares the following with typing.Optional for type coherence:
 - initializes proc with a ``pexpect.spawn`` of the adventure executable
 - initializes repl wrapper to sent/receive data to the game
 
+## startdemo loop
+- parameter is agent
+- which exposes methods in AgentSession
+- uses``input_items: list[TResponseInputItem] = []``
+- sends result to ``Runner.run_streamed``
+- result events are only printed
+
+
+
 
