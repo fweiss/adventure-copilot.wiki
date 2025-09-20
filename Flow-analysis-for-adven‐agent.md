@@ -40,7 +40,8 @@ It also declares the following with typing.Optional for type coherence:
 - sends result to ``Runner.run_streamed``
 - result events are only printed
 
-> Need to change input prompt in ``agents/repl.py``
+> Need to change input prompt in ``agents/repl.py``. Need to figure out wher the real on is. 
+> The demo code is just supposed to print the output.
 
 
 
