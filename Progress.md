@@ -20,3 +20,29 @@ I can't show all rooms at once since you'll need to explore the cave to find the
 9. **Small Pit**: Misty pit with stone steps.
 10. **Vast Hall**: Mist-filled hall with stone staircase and openings.
 ```
+## 20250925
+- added total_tokens display
+- got diamonds
+- got to maze of twisty little passages
+```
+[5293] >show visited rooms
+
+[Agent updated: Game-REPL Agent]
+Here's a summary of the rooms you've visited:
+
+1. End of the road before a brick building
+2. Inside the building (well house)
+3. Valley beside a stream
+4. Depression with a locked grate
+5. Chamber beneath the grate
+6. Cobble passage
+7. Debris room (found a rod and learned "XYZZY")
+8. Splendid chamber (found a bird)
+9. Hall of the Mountain King (encountered a snake)
+10. West side chamber (found coins)
+11. Crossover of high n/s and low e/w passages
+12. West end of a long featureless hall
+13. East end of a long hall
+14. West end of the Hall of Mists (found diamonds)
+15. Maze of twisty little passages
+```
