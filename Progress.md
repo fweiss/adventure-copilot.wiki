@@ -46,3 +46,19 @@ Here's a summary of the rooms you've visited:
 14. West end of the Hall of Mists (found diamonds)
 15. Maze of twisty little passages
 ```
+## 20250928
+In addition to listing visited rooms:
+- [2796] >show path from building to splendid chanmber
+```
+Here's the path from the building to the splendid chamber:
+
+1. **Enter the building**.
+2. **Out to the front of the building**.
+3. **Downstream** to the valley.
+4. Continue **depression** to the grate.
+5. **Unlock** and go **down** the grate.
+6. **West** to the low passage.
+7. **West** again to the debris room.
+8. Continue **west** to the awkward canyon.
+9. **West** to the splendid chamber.
+```
